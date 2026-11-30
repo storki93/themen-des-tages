@@ -592,5 +592,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:0568b165933a0857/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1129/AU-20261129-1901-3300.mp3",
     "length": "25647405"
+  },
+  "urn:ard:publication:0a92078ae81eaf60": {
+    "title": "Pedro Sánchez verliert Parlamentswahl in Spanien",
+    "description": "Der spanische Ministerpräsident Sánchez tritt nach der Niederlage als Vorsitzender seiner Sozialistischen Partei PSOE zurück. Er verzichtet auch auf sein Abgeordnetenmandat.",
+    "date": "2026-11-30T17:05:00+01:00",
+    "duration": 1533,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:0a92078ae81eaf60/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-1734-1600.mp3",
+    "length": "24535341"
   }
 }
