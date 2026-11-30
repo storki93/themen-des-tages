@@ -583,5 +583,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:4bab82328878eb85/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1127/AU-20261127-1731-2400.mp3",
     "length": "23647533"
+  },
+  "urn:ard:publication:0568b165933a0857": {
+    "title": "Machtwechsel in Madrid?",
+    "description": "Die vorgezogene Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Es zeichnet sich eine hohe Wahlbeteiligung ab.",
+    "date": "2026-11-29T18:33:00+01:00",
+    "duration": 1602,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:0568b165933a0857/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1129/AU-20261129-1901-3300.mp3",
+    "length": "25647405"
   }
 }
