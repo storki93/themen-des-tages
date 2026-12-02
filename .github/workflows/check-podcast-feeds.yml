@@ -1,7 +1,8 @@
-name: Check podcast feeds
+name: Check ARD podcast feed
 on:
   schedule:
-    - cron: '43 20 * * *'
+    - cron: '15 17 * * *'
+    - cron: '15 16 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,7 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Check Canary Islands local time
+        id: local
+        run: |
+          echo "hour=$(TZ=Atlantic/Canary date +%H)" >> "$GITHUB_OUTPUT"
       - name: Compare live feeds with publishers
+        if: github.event_name != 'schedule' || steps.local.outputs.hour == '17'
         run: |
           python3 - <<'PY'
           import json, re, time
@@ -63,7 +69,7 @@ jobs:
                   return False, f'{label}: could not verify ({exc!r})'
 
           with ThreadPoolExecutor(max_workers=2) as pool:
-              results = list(pool.map(check, [('NDR – Themen des Tages', 'feed.xml', ndr), ('Hora 14 Canarias', 'hora-14-canarias.xml', ser)]))
+              results = list(pool.map(check, [('NDR – Themen des Tages', 'feed.xml', ndr)]))
           for ok, message in results:
               print(('OK: ' if ok else 'FAIL: ') + message)
           raise SystemExit(0 if all(ok for ok, _ in results) else 1)
