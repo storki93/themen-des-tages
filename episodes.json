@@ -601,5 +601,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:0a92078ae81eaf60/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-1734-1600.mp3",
     "length": "24535341"
+  },
+  "urn:ard:publication:2daa74308ac05df0": {
+    "title": "Länger arbeiten: Kommt der Renten-Kompromiss?",
+    "description": "Die schwarz-rote Koalition scheint sich bei der abschlagsfreien Frührente einig zu sein. Deren Bezugsdauer soll nach Informationen des ARD-Hauptstadtstudios bis 2047 schrittweise halbiert werden.",
+    "date": "2026-12-01T17:05:00+01:00",
+    "duration": 1415,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:2daa74308ac05df0/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1201/AU-20261201-1731-5600.mp3",
+    "length": "22651053"
   }
 }
