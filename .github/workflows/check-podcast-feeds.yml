@@ -1,0 +1,70 @@
+name: Check podcast feeds
+on:
+  schedule:
+    - cron: '43 20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-podcast-feeds.yml']
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare live feeds with publishers
+        run: |
+          python3 - <<'PY'
+          import json, re, time
+          import urllib.request as web
+          import xml.etree.ElementTree as xml
+          from concurrent.futures import ThreadPoolExecutor
+          from datetime import datetime
+          from email.utils import parsedate_to_datetime
+
+          base = 'https://storki93.github.io/themen-des-tages/'
+
+          def fetch(url):
+              for attempt in range(3):
+                  try:
+                      request = web.Request(url, headers={'User-Agent': 'PodcastFeedMonitor/1.0', 'Cache-Control': 'no-cache'})
+                      with web.urlopen(request, timeout=20) as response:
+                          return response.read()
+                  except (OSError, ValueError):
+                      if attempt == 2:
+                          raise
+                      time.sleep(3 * (attempt + 1))
+
+          def ndr():
+              page = fetch('https://www.ardsounds.de/sendung/themen-des-tages/urn:ard:show:82cae2879831698e/')
+              data = json.loads(re.search(rb'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', page, re.S)[1])
+              items = data['props']['pageProps']['initialData']['data']['result']['items']['nodes']
+              return max((datetime.fromisoformat(i['publishDate']), i['title']) for i in items)
+
+          def ser():
+              items = json.loads(fetch('https://fapi-top.prisasd.com/podcast/playser/hora_14_canarias.xml'))['data']
+              pattern = r'Hora 14 (?:Fin de semana )?Canarias \(\d{2}/\d{2}/\d{4}\)'
+              return max((datetime.fromisoformat(i['publication_date_start']), i['rss_title']) for i in items
+                         if re.fullmatch(pattern, i.get('rss_title') or '', re.I)
+                         and any(a.get('mimetype') in ('audio/mp3', 'audio/mpeg') and a.get('size') and a.get('url') for a in i.get('asset', [])))
+
+          def check(spec):
+              label, path, source = spec
+              try:
+                  expected = source()
+                  items = xml.fromstring(fetch(base + path)).findall('channel/item')
+                  available = {(parsedate_to_datetime(i.findtext('pubDate')), i.findtext('title')) for i in items
+                               if i.find('enclosure') is not None and i.find('enclosure').get('url')}
+                  if expected in available:
+                      return True, f'{label}: up to date ({expected[1]!r})'
+                  latest = max(available) if available else None
+                  return False, f'{label}: missing {expected[1]!r} ({expected[0].isoformat()}); latest feed entry: {latest!r}'
+              except Exception as exc:
+                  return False, f'{label}: could not verify ({exc!r})'
+
+          with ThreadPoolExecutor(max_workers=2) as pool:
+              results = list(pool.map(check, [('NDR – Themen des Tages', 'feed.xml', ndr), ('Hora 14 Canarias', 'hora-14-canarias.xml', ser)]))
+          for ok, message in results:
+              print(('OK: ' if ok else 'FAIL: ') + message)
+          raise SystemExit(0 if all(ok for ok, _ in results) else 1)
+          PY
