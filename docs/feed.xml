@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:06:00 +0100</lastBuildDate>
+    <item>
+      <title>Löst der Spritpreisdeckel die Probleme an der Tankstelle?</title>
+      <description>Die Bundesregierung hat sich auf einen Spritpreisdeckel geeinigt. Die Preise für Benzin und Diesel werden demnach stärker gedeckelt als zuvor geplant. Wir erklären, wie die Obergrenze berechnet wird und wie die Koalition zu der Einigung kam.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:7ce5951cceb6019e/</link>
+      <guid isPermaLink="false">urn:ard:publication:7ce5951cceb6019e</guid>
+      <pubDate>Wed, 02 Dec 2026 17:06:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1202/AU-20261202-1733-1900.mp3" length="24490029" type="audio/mpeg" />
+      <itunes:duration>1530</itunes:duration>
+    </item>
     <item>
       <title>Länger arbeiten: Kommt der Renten-Kompromiss?</title>
       <description>Die schwarz-rote Koalition scheint sich bei der abschlagsfreien Frührente einig zu sein. Deren Bezugsdauer soll nach Informationen des ARD-Hauptstadtstudios bis 2047 schrittweise halbiert werden.</description>
