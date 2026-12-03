@@ -1,8 +1,8 @@
 name: Check ARD podcast feed
 on:
   schedule:
+    - cron: '15 18 * * *'
     - cron: '15 17 * * *'
-    - cron: '15 16 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ jobs:
         run: |
           echo "hour=$(TZ=Atlantic/Canary date +%H)" >> "$GITHUB_OUTPUT"
       - name: Compare live feeds with publishers
-        if: github.event_name != 'schedule' || steps.local.outputs.hour == '17'
+        if: github.event_name != 'schedule' || steps.local.outputs.hour == '18'
         run: |
           python3 - <<'PY'
           import json, re, time
