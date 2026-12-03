@@ -619,5 +619,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:7ce5951cceb6019e/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1202/AU-20261202-1733-1900.mp3",
     "length": "24490029"
+  },
+  "urn:ard:publication:437c114299a0fc9b": {
+    "title": "Sorge um Eskalation? Angriff auf deutsche Botschaft in Kiew",
+    "description": "Der Vorfall sei Teil der hybriden Kriegsführung, die Putin betreibe und habe Potenzial für eine Eskalation. Das Auswärtige Amt hat inzwischen den russischen Botschafter einbestellt.",
+    "date": "2026-12-03T17:05:00+01:00",
+    "duration": 1496,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:437c114299a0fc9b/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1203/AU-20261203-1731-5700.mp3",
+    "length": "23948589"
   }
 }

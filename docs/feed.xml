@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 17:06:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>Sorge um Eskalation? Angriff auf deutsche Botschaft in Kiew</title>
+      <description>Der Vorfall sei Teil der hybriden Kriegsführung, die Putin betreibe und habe Potenzial für eine Eskalation. Das Auswärtige Amt hat inzwischen den russischen Botschafter einbestellt.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:437c114299a0fc9b/</link>
+      <guid isPermaLink="false">urn:ard:publication:437c114299a0fc9b</guid>
+      <pubDate>Thu, 03 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1203/AU-20261203-1731-5700.mp3" length="23948589" type="audio/mpeg" />
+      <itunes:duration>1496</itunes:duration>
+    </item>
     <item>
       <title>Löst der Spritpreisdeckel die Probleme an der Tankstelle?</title>
       <description>Die Bundesregierung hat sich auf einen Spritpreisdeckel geeinigt. Die Preise für Benzin und Diesel werden demnach stärker gedeckelt als zuvor geplant. Wir erklären, wie die Obergrenze berechnet wird und wie die Koalition zu der Einigung kam.</description>
