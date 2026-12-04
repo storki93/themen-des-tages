@@ -628,5 +628,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:437c114299a0fc9b/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1203/AU-20261203-1731-5700.mp3",
     "length": "23948589"
+  },
+  "urn:ard:publication:36c379934d564e93": {
+    "title": "Innenminister wollen aktivere Rolle der EU bei Sicherheitspolitik",
+    "description": "Mit Beratungen zu Migration, Cybersicherheit und hybriden Angriffen ist am Freitag die Innenministerkonferenz von Bund und Ländern (IMK) in Hamburg zu Ende gegangen.",
+    "date": "2026-12-04T17:05:00+01:00",
+    "duration": 1457,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:36c379934d564e93/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1204/AU-20261204-1731-1900.mp3",
+    "length": "23321517"
   }
 }
