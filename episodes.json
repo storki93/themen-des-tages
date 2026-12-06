@@ -637,5 +637,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:36c379934d564e93/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1204/AU-20261204-1731-1900.mp3",
     "length": "23321517"
+  },
+  "urn:ard:publication:c6adac35b997890d": {
+    "title": "NDR Info - Themen des Tages",
+    "description": "Die Themen des Tages mit nationalen und internationalen Nachrichten im Überblick.",
+    "date": "2026-12-06T18:32:00+01:00",
+    "duration": 1803,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:c6adac35b997890d/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1206/AU-20261206-1905-0100.mp3",
+    "length": "28853421"
   }
 }
