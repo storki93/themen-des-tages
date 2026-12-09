@@ -15,7 +15,25 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>Ein gespaltenes Land: Sachsen-Anhalt nach der Wahl</title>
+      <description>Ministerpräsident Siegmund will einen Großteil seiner Vorhaben in Sachsen-Anhalt am Parlament vorbei mit Erlassen umsetzen. Im Landtag ist die AfD auf Stimmen anderer Parteien angewiesen.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:8387e9cf31d83207/</link>
+      <guid isPermaLink="false">urn:ard:publication:8387e9cf31d83207</guid>
+      <pubDate>Wed, 09 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1209/AU-20261209-1732-0800.mp3" length="23458605" type="audio/mpeg" />
+      <itunes:duration>1466</itunes:duration>
+    </item>
+    <item>
+      <title>Ministerpräsidentenwahl in Sachsen-Anhalt: Das Ende der Brandmauer?</title>
+      <description>Ulrich Siegmund ist deutschlandweit der erste AfD-Ministerpräsident. Er erreichte im zweiten Wahlgang mit 5 Stimmen aus anderen Fraktionen die nötige Mehrheit.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:8d7df792fefde6f9/</link>
+      <guid isPermaLink="false">urn:ard:publication:8d7df792fefde6f9</guid>
+      <pubDate>Tue, 08 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1208/AU-20261208-1734-0700.mp3" length="25542189" type="audio/mpeg" />
+      <itunes:duration>1596</itunes:duration>
+    </item>
     <item>
       <title>Neuneinhalb Jahre Haft im "White Tiger"-Mordprozess</title>
       <description>Das Landgericht Hamburg hat den Angeklagten im "White Tiger"-Mordprozess zu einer Jugendstrafe von neuneinhalb Jahren verurteilt. Er wurde wegen 204 Straftaten auf unterschiedlichen Kontinenten angeklagt.</description>
