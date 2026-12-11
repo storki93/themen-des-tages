@@ -673,5 +673,23 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:8d7df792fefde6f9/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1208/AU-20261208-1734-0700.mp3",
     "length": "25542189"
+  },
+  "urn:ard:publication:d9d6a462744b4fc2": {
+    "title": "MPK: erstmals mit AfD und erstmals mit neuer Kandidatin für SPD-Vorsitz",
+    "description": "Keine Normalität. Mauela Schwesig traf heute bei der Ministerpräsidentenkonferenz auf den Regierungschef von Sachsen-Anhalt Ulrich Siegmund.",
+    "date": "2026-12-10T18:35:00+01:00",
+    "duration": 1433,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:d9d6a462744b4fc2/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-1900-5600.mp3",
+    "length": "22934829"
+  },
+  "urn:ard:publication:2356ae0284b62677": {
+    "title": "MPK: erstmals mit AfD und erstmals mit neuer Kandidatin für SPD-Vorsitz",
+    "description": "Keine Normalität. Mauela Schwesig traf heute bei der Ministerpräsidentenkonferenz auf den Regierungschef von Sachsen-Anhalt Ulrich Siegmund.",
+    "date": "2026-12-10T17:06:00+01:00",
+    "duration": 1400,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:2356ae0284b62677/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-1731-5000.mp3",
+    "length": "22411053"
   }
 }
