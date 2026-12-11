@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 18:35:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>Bundestag beschließt Pflegereform</title>
+      <description>Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:49a945bccf3fcd24/</link>
+      <guid isPermaLink="false">urn:ard:publication:49a945bccf3fcd24</guid>
+      <pubDate>Fri, 11 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1211/AU-20261211-1732-4800.mp3" length="24386349" type="audio/mpeg" />
+      <itunes:duration>1524</itunes:duration>
+    </item>
     <item>
       <title>MPK: erstmals mit AfD und erstmals mit neuer Kandidatin für SPD-Vorsitz</title>
       <description>Keine Normalität. Mauela Schwesig traf heute bei der Ministerpräsidentenkonferenz auf den Regierungschef von Sachsen-Anhalt Ulrich Siegmund.</description>

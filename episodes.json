@@ -691,5 +691,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:2356ae0284b62677/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-1731-5000.mp3",
     "length": "22411053"
+  },
+  "urn:ard:publication:49a945bccf3fcd24": {
+    "title": "Bundestag beschließt Pflegereform",
+    "description": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
+    "date": "2026-12-11T17:05:00+01:00",
+    "duration": 1524,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:49a945bccf3fcd24/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1211/AU-20261211-1732-4800.mp3",
+    "length": "24386349"
   }
 }
