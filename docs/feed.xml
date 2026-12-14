@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:33:00 +0100</lastBuildDate>
+    <item>
+      <title>Ein Bild der Verwüstung in Baric (Serbien)</title>
+      <description>Nach der verheerenden Explosion in einer Munitionsfabrik nahe Belgrad ist die Ursache weiterhin unklar. Mindestens 13 Menschen starben, fast 1.800 wurden verletzt. Häuser und Autos wurden zerstört.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:9ff42455412674c0/</link>
+      <guid isPermaLink="false">urn:ard:publication:9ff42455412674c0</guid>
+      <pubDate>Sun, 13 Dec 2026 18:33:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1213/AU-20261213-1902-3900.mp3" length="25412781" type="audio/mpeg" />
+      <itunes:duration>1588</itunes:duration>
+    </item>
     <item>
       <title>Bundestag beschließt Pflegereform</title>
       <description>Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.</description>
