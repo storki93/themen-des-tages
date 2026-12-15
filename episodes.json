@@ -702,12 +702,21 @@
     "length": "24386349"
   },
   "urn:ard:publication:9ff42455412674c0": {
-    "title": "Ein Bild der Verwüstung in Baric (Serbien)",
+    "title": "Ein Bild der Verwüstung im serbischen Baric",
     "description": "Nach der verheerenden Explosion in einer Munitionsfabrik nahe Belgrad ist die Ursache weiterhin unklar. Mindestens 13 Menschen starben, fast 1.800 wurden verletzt. Häuser und Autos wurden zerstört.",
     "date": "2026-12-13T18:33:00+01:00",
     "duration": 1588,
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:9ff42455412674c0/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1213/AU-20261213-1902-3900.mp3",
     "length": "25412781"
+  },
+  "urn:ard:publication:95dd505b10778319": {
+    "title": "Gegen Wucher: Das schlägt die Mietrechtskommission vor",
+    "description": "Die Mietrechtskommission hat ihre Ergebnisse vorgestellt: Mietwucher soll schwerer werden. Was sonst noch drinsteht, besprechen wir in den Themen des Tages - und natürlich geht es auch um den G20 Gipfel und die Lage in Serbien nach den Explosionen.",
+    "date": "2026-12-14T17:06:00+01:00",
+    "duration": 1555,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:95dd505b10778319/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1733-4300.mp3",
+    "length": "24893229"
   }
 }
