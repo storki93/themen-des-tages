@@ -718,5 +718,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:95dd505b10778319/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1733-4300.mp3",
     "length": "24893229"
+  },
+  "urn:ard:publication:660e9766b35ad641": {
+    "title": "Gesundheitssystem: Experten schlagen grundlegende Reformen vor",
+    "description": "Eine von der Bundesregierung eingesetzte Kommission schlägt grundlegende Reformen im deutschen Gesundheitssystem vor. Damit soll die gesetzliche Krankenversicherung finanziell stabilisiert werden.",
+    "date": "2026-12-15T17:05:00+01:00",
+    "duration": 1585,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:660e9766b35ad641/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1215/AU-20261215-1733-5100.mp3",
+    "length": "25373997"
   }
 }

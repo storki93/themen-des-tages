@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 17:06:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>Gesundheitssystem: Experten schlagen grundlegende Reformen vor</title>
+      <description>Eine von der Bundesregierung eingesetzte Kommission schlägt grundlegende Reformen im deutschen Gesundheitssystem vor. Damit soll die gesetzliche Krankenversicherung finanziell stabilisiert werden.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:660e9766b35ad641/</link>
+      <guid isPermaLink="false">urn:ard:publication:660e9766b35ad641</guid>
+      <pubDate>Tue, 15 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1215/AU-20261215-1733-5100.mp3" length="25373997" type="audio/mpeg" />
+      <itunes:duration>1585</itunes:duration>
+    </item>
     <item>
       <title>Gegen Wucher: Das schlägt die Mietrechtskommission vor</title>
       <description>Die Mietrechtskommission hat ihre Ergebnisse vorgestellt: Mietwucher soll schwerer werden. Was sonst noch drinsteht, besprechen wir in den Themen des Tages - und natürlich geht es auch um den G20 Gipfel und die Lage in Serbien nach den Explosionen.</description>
