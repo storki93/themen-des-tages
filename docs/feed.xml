@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>AfD-Verbotsverfahren wird geprüft</title>
+      <description>Der Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:b82a14c6d2d5a67c/</link>
+      <guid isPermaLink="false">urn:ard:publication:b82a14c6d2d5a67c</guid>
+      <pubDate>Fri, 18 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1218/AU-20261218-1731-4100.mp3" length="23960493" type="audio/mpeg" />
+      <itunes:duration>1497</itunes:duration>
+    </item>
     <item>
       <title>Süchtig machende Funktionen: EU-Rekordstrafe für TikTok</title>
       <description>Die Kommission verhängt gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro - wegen des Verstoßes gegen das Gesetz über digitale Dienste. Hintergrund ist das süchtig machende Design und Abläufe der Plattform.</description>

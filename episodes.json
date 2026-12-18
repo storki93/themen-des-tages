@@ -745,5 +745,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:e008088de35e7a1e/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1217/AU-20261217-1732-1800.mp3",
     "length": "24268845"
+  },
+  "urn:ard:publication:b82a14c6d2d5a67c": {
+    "title": "AfD-Verbotsverfahren wird geprüft",
+    "description": "Der Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen.",
+    "date": "2026-12-18T17:05:00+01:00",
+    "duration": 1497,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:b82a14c6d2d5a67c/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1218/AU-20261218-1731-4100.mp3",
+    "length": "23960493"
   }
 }
