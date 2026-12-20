@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:33:00 +0100</lastBuildDate>
+    <item>
+      <title>Gedenken in Magdeburg zwei Jahre nach Anschlag auf Weihnachtsmarkt</title>
+      <description>2016 und 2024: Berlin und Magdeburg stehen für verheerende Anschläge auf Weihnachtsmärkte, mit etlichen Toten und Verletzten. In Magdeburg wurde heute der Opfer gedacht.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:9675202e22080cf2/</link>
+      <guid isPermaLink="false">urn:ard:publication:9675202e22080cf2</guid>
+      <pubDate>Sun, 20 Dec 2026 18:33:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1220/AU-20261220-1901-0000.mp3" length="25191981" type="audio/mpeg" />
+      <itunes:duration>1574</itunes:duration>
+    </item>
     <item>
       <title>AfD-Verbotsverfahren wird geprüft</title>
       <description>Der Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen.</description>
