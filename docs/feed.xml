@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>AfD-Verbotsprüfung - Deutliche Kritik an Merz' Machtwort</title>
+      <description>Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter, auch das Machtwort des Kanzlers beruhigt die Debatte nicht.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:d3cfa1772a09801b/</link>
+      <guid isPermaLink="false">urn:ard:publication:d3cfa1772a09801b</guid>
+      <pubDate>Tue, 22 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1222/AU-20261222-1732-3200.mp3" length="23536173" type="audio/mpeg" />
+      <itunes:duration>1470</itunes:duration>
+    </item>
     <item>
       <title>Lage in Israel eskaliert weiter</title>
       <description>Nach seiner Abwahl mobilisiert Ex-Premier Benjamin Netanjahu seine Anhänger weiter, bis zu einem Sturz der neuen Koalition zu demonstrieren.</description>

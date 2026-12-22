@@ -772,5 +772,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:a4e7cfdd2c1f9883/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1221/AU-20261221-1733-5100.mp3",
     "length": "25967661"
+  },
+  "urn:ard:publication:d3cfa1772a09801b": {
+    "title": "AfD-Verbotsprüfung - Deutliche Kritik an Merz' Machtwort",
+    "description": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter, auch das Machtwort des Kanzlers beruhigt die Debatte nicht.",
+    "date": "2026-12-22T17:05:00+01:00",
+    "duration": 1470,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:d3cfa1772a09801b/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1222/AU-20261222-1732-3200.mp3",
+    "length": "23536173"
   }
 }
