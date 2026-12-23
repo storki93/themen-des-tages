@@ -781,5 +781,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:d3cfa1772a09801b/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1222/AU-20261222-1732-3200.mp3",
     "length": "23536173"
+  },
+  "urn:ard:publication:d99ad809d7cc48d3": {
+    "title": "Hollywoodstar Clint Eastwood ist tot",
+    "description": "Als Schauspieler, Regisseur und Produzent gehörte die Hollywood-Ikone über Jahrzehnte zu den prägendsten Persönlichkeiten der Filmbranche. Clint Eastwood starb im Alter von 96 Jahren.",
+    "date": "2026-12-23T17:05:00+01:00",
+    "duration": 1498,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:d99ad809d7cc48d3/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1223/AU-20261223-1732-3400.mp3",
+    "length": "23973933"
   }
 }

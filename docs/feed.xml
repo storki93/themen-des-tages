@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>Hollywoodstar Clint Eastwood ist tot</title>
+      <description>Als Schauspieler, Regisseur und Produzent gehörte die Hollywood-Ikone über Jahrzehnte zu den prägendsten Persönlichkeiten der Filmbranche. Clint Eastwood starb im Alter von 96 Jahren.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:d99ad809d7cc48d3/</link>
+      <guid isPermaLink="false">urn:ard:publication:d99ad809d7cc48d3</guid>
+      <pubDate>Wed, 23 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1223/AU-20261223-1732-3400.mp3" length="23973933" type="audio/mpeg" />
+      <itunes:duration>1498</itunes:duration>
+    </item>
     <item>
       <title>AfD-Verbotsprüfung - Deutliche Kritik an Merz' Machtwort</title>
       <description>Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter, auch das Machtwort des Kanzlers beruhigt die Debatte nicht.</description>
