@@ -790,5 +790,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:d99ad809d7cc48d3/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1223/AU-20261223-1732-3400.mp3",
     "length": "23973933"
+  },
+  "urn:ard:publication:54dbd11abfcb49c0": {
+    "title": "Weihnachtsbotschaft des Papstes: Appell für Menschenwürde",
+    "description": "Papst Leo XIV. hat an Weihnachten zu mehr Menschlichkeit aufgerufen. Angesichts von Kriegen, Ungerechtigkeit und den Gefahren Künstlicher Intelligenz müsse stets die Würde des Menschen im Mittelpunkt stehen.",
+    "date": "2026-12-25T18:31:00+01:00",
+    "duration": 1639,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:54dbd11abfcb49c0/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1225/AU-20261225-1901-5100.mp3",
+    "length": "26229549"
   }
 }
