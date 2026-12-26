@@ -799,5 +799,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:54dbd11abfcb49c0/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1225/AU-20261225-1901-5100.mp3",
     "length": "26229549"
+  },
+  "urn:ard:publication:dc3563bc847661c9": {
+    "title": "Ukraine: Was war die Waffenruhe wert?",
+    "description": "Die Waffenruhe zwischen der Ukraine und Russland ist beendet. Was hat sie gebracht und wie geht es jetzt weiter?",
+    "date": "2026-12-26T18:32:00+01:00",
+    "duration": 1584,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:dc3563bc847661c9/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1226/AU-20261226-1901-2400.mp3",
+    "length": "25350189"
   }
 }
