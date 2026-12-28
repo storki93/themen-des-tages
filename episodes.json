@@ -817,5 +817,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:e07423b3d2a5699e/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1227/AU-20261227-1902-1200.mp3",
     "length": "24362541"
+  },
+  "urn:ard:publication:d7a044eb3248ae78": {
+    "title": "USA greifen Kuba an - Hintergründe und Reaktionen",
+    "description": "Der Angriff der USA auf Kuba hat international Reaktionen ausgelöst. Wir fassen die jüngsten Ereignisse zusammen. Außerdem blicken wir nach Leverkusen, wo ein Wohnhaus eingestürzt ist.",
+    "date": "2026-12-28T17:05:00+01:00",
+    "duration": 1449,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:d7a044eb3248ae78/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1228/AU-20261228-1731-3400.mp3",
+    "length": "23194413"
   }
 }

@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 18:33:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <item>
+      <title>USA greifen Kuba an - Hintergründe und Reaktionen</title>
+      <description>Der Angriff der USA auf Kuba hat international Reaktionen ausgelöst. Wir fassen die jüngsten Ereignisse zusammen. Außerdem blicken wir nach Leverkusen, wo ein Wohnhaus eingestürzt ist.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:d7a044eb3248ae78/</link>
+      <guid isPermaLink="false">urn:ard:publication:d7a044eb3248ae78</guid>
+      <pubDate>Mon, 28 Dec 2026 17:05:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2026/1228/AU-20261228-1731-3400.mp3" length="23194413" type="audio/mpeg" />
+      <itunes:duration>1449</itunes:duration>
+    </item>
     <item>
       <title>KI und EUDI-Wallet: Der Chaos Computer Club (CCC) tagt in Hamburg</title>
       <description>Die Jahrestagung des CCC in Hamburg ist das größte Hackertreffen in Europa. Heute lag der Fokus auf KI und der ab dem 2.1.27 verfügbaren App d-You, der deutschen EUDI-Wallet-Variante.</description>
