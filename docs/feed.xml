@@ -15,7 +15,16 @@
     </image>
     <itunes:image href="https://storki93.github.io/themen-des-tages/cover.jpg" />
     <atom:link href="https://storki93.github.io/themen-des-tages/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:33:00 +0100</lastBuildDate>
+    <item>
+      <title>Der Jahreswechel im Norden: Meist friedlich</title>
+      <description>Polizei und Feuerwehr ziehen eine überwiegend positive Bilanz. Dennoch gab es schwere Zwischenfälle: Ein Mann starb beim Zünden von Feuerwerk. Zudem wurden Einsatzkräfte mehrfach angegriffen.</description>
+      <link>https://www.ardsounds.de/episode/urn:ard:episode:5a43a894554b1e0a/</link>
+      <guid isPermaLink="false">urn:ard:publication:5a43a894554b1e0a</guid>
+      <pubDate>Fri, 01 Jan 2027 18:33:00 +0100</pubDate>
+      <enclosure url="https://ndr-podcast.ard-mcdn.de/progressive/2027/0101/AU-20270101-1901-0500.mp3" length="24803757" type="audio/mpeg" />
+      <itunes:duration>1550</itunes:duration>
+    </item>
     <item>
       <title>Danke für nichts an der Tanke!</title>
       <description>Noch schnell volltanken, bevor das neue Jahr kommt und damit der Spritpreis-Deckel ausläuft. Auch die sogenannte 12-Uhr-Regel wird wieder abgeschafft - der ganz große Effekt ist ausgeblieben.</description>

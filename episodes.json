@@ -844,5 +844,14 @@
     "link": "https://www.ardsounds.de/episode/urn:ard:episode:cb2d6328fa9be9ff/",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1230/AU-20261230-1730-5000.mp3",
     "length": "23237037"
+  },
+  "urn:ard:publication:5a43a894554b1e0a": {
+    "title": "Der Jahreswechel im Norden: Meist friedlich",
+    "description": "Polizei und Feuerwehr ziehen eine überwiegend positive Bilanz. Dennoch gab es schwere Zwischenfälle: Ein Mann starb beim Zünden von Feuerwerk. Zudem wurden Einsatzkräfte mehrfach angegriffen.",
+    "date": "2027-01-01T18:33:00+01:00",
+    "duration": 1550,
+    "link": "https://www.ardsounds.de/episode/urn:ard:episode:5a43a894554b1e0a/",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2027/0101/AU-20270101-1901-0500.mp3",
+    "length": "24803757"
   }
 }
